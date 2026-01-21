@@ -96,7 +96,7 @@ class ClientResponse(BaseModel):
     followup_cadence: str
     specific_date: Optional[str] = None
     last_followup_date: Optional[str] = None
-    next_followup_date: str
+    next_followup_date: Optional[str] = None
     is_active: bool
     created_at: str
     updated_at: str
