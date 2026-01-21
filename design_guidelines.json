@@ -1,0 +1,147 @@
+{
+  "project_name": "Loop",
+  "design_philosophy": {
+    "core_vibe": "Calm, Effortless, Quiet Assistant",
+    "visual_style": "Minimalist, Soft, Nature-inspired",
+    "principles": [
+      "Zero Noise: Only show what is needed right now.",
+      "Softness over Sharpness: Rounded corners, pastel accents, gentle motion.",
+      "One-Click Actions: Reduce friction for the primary task (logging follow-ups).",
+      "Generous Whitespace: Use space to create focus, not borders."
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Inter, sans-serif"
+    },
+    "installation": "Import via Google Fonts in index.css: @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap');",
+    "usage_rules": {
+      "headings": "font-heading font-semibold tracking-tight text-gray-900",
+      "body": "font-sans text-gray-600 leading-relaxed",
+      "labels": "text-xs font-medium uppercase tracking-wider text-gray-400"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#2D5B4F",
+        "foreground": "#FFFFFF",
+        "description": "Deep calming green for primary actions (Buttons, Active States)"
+      },
+      "secondary": {
+        "DEFAULT": "#E8F5F1",
+        "foreground": "#2D5B4F",
+        "description": "Very pale green for secondary buttons and hover states"
+      },
+      "accent": {
+        "DEFAULT": "#A7D7C5",
+        "foreground": "#0F172A",
+        "description": "The brand soft green. Use for success states, highlights, and decorative elements."
+      },
+      "background": {
+        "DEFAULT": "#FFFFFF",
+        "alt": "#F9FAFB"
+      },
+      "muted": {
+        "DEFAULT": "#F3F4F6",
+        "foreground": "#6B7280"
+      },
+      "border": "#E5E7EB",
+      "input": "#F3F4F6"
+    },
+    "css_variables_update": {
+      "root": {
+        "--background": "0 0% 100%",
+        "--foreground": "222.2 84% 4.9%",
+        "--card": "0 0% 100%",
+        "--card-foreground": "222.2 84% 4.9%",
+        "--popover": "0 0% 100%",
+        "--popover-foreground": "222.2 84% 4.9%",
+        "--primary": "164 34% 27%",
+        "--primary-foreground": "0 0% 100%",
+        "--secondary": "164 34% 94%",
+        "--secondary-foreground": "164 34% 27%",
+        "--muted": "210 40% 96.1%",
+        "--muted-foreground": "215.4 16.3% 46.9%",
+        "--accent": "157 38% 75%",
+        "--accent-foreground": "222.2 47.4% 11.2%",
+        "--destructive": "0 84.2% 60.2%",
+        "--destructive-foreground": "210 40% 98%",
+        "--border": "214.3 31.8% 91.4%",
+        "--input": "214.3 31.8% 91.4%",
+        "--ring": "164 34% 27%",
+        "--radius": "0.75rem"
+      }
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "rounded-full font-medium transition-all duration-200",
+      "variants": {
+        "default": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-sm hover:shadow-md",
+        "outline": "border-2 border-gray-200 bg-transparent hover:bg-gray-50 text-gray-700",
+        "ghost": "hover:bg-secondary hover:text-primary"
+      }
+    },
+    "cards": {
+      "style": "bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300",
+      "padding": "p-6 or p-8"
+    },
+    "inputs": {
+      "style": "rounded-xl border-gray-200 bg-gray-50 focus:bg-white focus:ring-2 focus:ring-primary/20 transition-all"
+    },
+    "navigation": {
+      "style": "minimalist sidebar or topbar. Active links should have a soft background (bg-secondary) and primary text color."
+    }
+  },
+  "layout_strategies": {
+    "dashboard_today": {
+      "structure": "Single focused column (max-w-2xl mx-auto).",
+      "header": "Large, friendly greeting (e.g., 'Good Morning, Alex'). Date in subtle text.",
+      "content": "List of 'Due Today' cards. If empty, show a calm illustration or quote.",
+      "interaction": "Swipe or click checkmark to complete. Card fades out or moves to 'Done' section."
+    },
+    "client_list": {
+      "structure": "Clean table or grid of cards.",
+      "search": "Prominent, pill-shaped search bar at the top.",
+      "filters": "Simple text toggles (All, Leads, Active, Past)."
+    }
+  },
+  "assets": {
+    "images": {
+      "login_background": {
+        "url": "https://images.unsplash.com/photo-1700168333952-3d44a3f427af?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwY2FsbSUyMHdvcmtzcGFjZSUyMHBsYW50JTIwc3VubGlnaHR8ZW58MHx8fHwxNzY5MDA0MzYzfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Calm chair next to window, minimalist vibe",
+        "usage": "Full height on left side of login/signup page, or subtle background overlay."
+      },
+      "empty_state": {
+        "url": "https://images.unsplash.com/photo-1733471754436-a7b293256c43?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHw0fHxtaW5pbWFsaXN0JTIwY2FsbSUyMHdvcmtzcGFjZSUyMHBsYW50JTIwc3VubGlnaHR8ZW58MHx8fHwxNzY5MDA0MzYzfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Minimalist white chair and table",
+        "usage": "Use when 'Today' list is empty."
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px or 2px. Rounded ends."
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. UPDATE CSS: Replace the content of /app/frontend/src/index.css with the new CSS variables provided in the 'colors' section. Ensure fonts are imported.",
+    "2. CONFIGURE TAILWIND: Update tailwind.config.js to extend font families (Manrope, Inter) and ensure colors map to the CSS variables.",
+    "3. COMPONENT OVERRIDES: When using Shadcn components, override default sharp corners with 'rounded-xl' or 'rounded-2xl' to match the soft aesthetic.",
+    "4. LAYOUT: Implement the 'Today' view as the priority. It must be the first thing the user sees after login.",
+    "5. INTERACTION: Add 'sonner' toasts for actions like 'Follow-up logged'.",
+    "6. DATA-TESTID: Ensure every button, input, and card has a unique data-testid."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not use generic centered layouts. Use asymmetric balance.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for sticky headers.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Prioritize using pre-existing components from src/components/ui.",
+    "Components MUST use named exports.",
+    "Pages MUST use default exports."
+  ]
+}
